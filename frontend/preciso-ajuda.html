@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preciso de Ajuda - EncostaSegura Recife</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="header-nav">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+            <h2>Preciso de Ajuda</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="alert-box alerta-vermelho">
+            <h3><i class="fa-solid fa-phone"></i> Risco imediato de vida?</h3>
+            <p>Ligue agora: Defesa Civil <strong>199</strong> · Bombeiros <strong>193</strong> · SAMU <strong>192</strong></p>
+        </section>
+        <div id="mensagem" class="mensagem" role="status"></div>
+        <form id="form-ajuda" class="card form">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" maxlength="120" required>
+
+            <label for="telefone">Telefone para contato</label>
+            <input type="tel" id="telefone" placeholder="(81) 99999-9999" maxlength="20" required>
+
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" placeholder="Rua, número e bairro" maxlength="200" required>
+
+            <label for="tipo-ajuda">Do que você precisa?</label>
+            <select id="tipo-ajuda" required>
+                <option value="">Selecione...</option>
+                <option value="abrigo">Abrigo / lugar para ficar</option>
+                <option value="alimentos">Alimentos e água</option>
+                <option value="resgate">Resgate / remoção</option>
+                <option value="saude">Atendimento de saúde</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <label for="pessoas">Quantas pessoas?</label>
+            <input type="number" id="pessoas" min="1" max="50" value="1" required>
+
+            <label for="descricao">Detalhes (opcional)</label>
+            <textarea id="descricao" rows="3" maxlength="1000"></textarea>
+
+            <button type="submit" class="btn btn-sucesso">Pedir Ajuda</button>
+        </form>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/preciso-ajuda.js"></script>
+</body>
+</html>

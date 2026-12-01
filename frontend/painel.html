@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Defesa Civil - EncostaSegura Recife</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="header-nav">
+            <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+            <h2>Painel Defesa Civil</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <form id="form-chave" class="card form">
+            <label for="chave">Chave do servidor público</label>
+            <input type="password" id="chave" autocomplete="off" required>
+            <button type="submit" class="btn">Entrar</button>
+        </form>
+        <div id="mensagem" class="mensagem" role="status"></div>
+        <div id="area-painel" hidden>
+            <h3 class="info-text">Ocorrências de risco</h3>
+            <div id="lista-ocorrencias"></div>
+            <h3 class="info-text">Pedidos de ajuda</h3>
+            <div id="lista-pedidos"></div>
+            <h3 class="info-text">Vagas nos abrigos</h3>
+            <div id="lista-abrigos"></div>
+        </div>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/painel.js"></script>
+</body>
+</html>
